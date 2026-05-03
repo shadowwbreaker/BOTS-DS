@@ -1,0 +1,21 @@
+# Секретные файлы
+.env
+*.env
+
+# Виртуальное окружение
+venv/
+bots-env/
+env/
+
+# Файлы Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Логи
+*.log
+
+# Настройки IDE
+.vscode/
+.idea/

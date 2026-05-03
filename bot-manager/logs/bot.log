@@ -1,0 +1,568 @@
+2025-10-09 17:18:45 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 17:18:45 - discord_bot - INFO - 🔄 Запуск бота...
+2025-10-09 17:18:45 - disnake.client - INFO - Cleaning up tasks.
+2025-10-09 17:18:45 - disnake.client - INFO - Closing the event loop.
+2025-10-09 17:18:45 - discord_bot - CRITICAL - ❌ Критическая ошибка при запуске бота: unrecognized token: "#"
+2025-10-09 17:18:45 - discord_bot - INFO - 🔴 Бот завершил работу
+2025-10-09 17:26:40 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 17:26:40 - discord_bot - INFO - 🔄 Запуск бота...
+2025-10-09 17:26:40 - disnake.client - INFO - Cleaning up tasks.
+2025-10-09 17:26:40 - disnake.client - INFO - Closing the event loop.
+2025-10-09 17:26:40 - discord_bot - CRITICAL - ❌ Критическая ошибка при запуске бота: unrecognized token: "#"
+2025-10-09 17:26:40 - discord_bot - INFO - 🔴 Бот завершил работу
+2025-10-09 17:36:09 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 17:36:09 - root - INFO - 🔄 Запуск бота...
+2025-10-09 17:36:09 - root - ERROR - ❌ Ошибка инициализации базы данных: unrecognized token: "#"
+2025-10-09 17:36:09 - root - CRITICAL - ❌ Критическая ошибка при запуске бота: unrecognized token: "#"
+2025-10-09 17:36:09 - root - INFO - 🔴 Бот завершил работу
+2025-10-09 17:36:37 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 17:36:37 - root - INFO - 🔄 Запуск бота...
+2025-10-09 17:36:37 - root - ERROR - ❌ Ошибка инициализации базы данных: unrecognized token: "#"
+2025-10-09 17:36:37 - root - CRITICAL - ❌ Критическая ошибка при запуске бота: unrecognized token: "#"
+2025-10-09 17:36:37 - root - INFO - 🔴 Бот завершил работу
+2025-10-09 17:37:31 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 17:37:31 - root - INFO - 🔄 Запуск бота...
+2025-10-09 17:37:31 - root - ERROR - ❌ Ошибка инициализации базы данных: unrecognized token: "#"
+2025-10-09 17:37:31 - root - CRITICAL - ❌ Критическая ошибка при запуске бота: unrecognized token: "#"
+2025-10-09 17:37:31 - root - INFO - 🔴 Бот завершил работу
+2025-10-09 17:40:54 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 17:40:54 - root - INFO - 🔄 Запуск бота...
+2025-10-09 17:40:54 - root - ERROR - ❌ Ошибка инициализации базы данных: unrecognized token: "#"
+2025-10-09 17:40:54 - root - CRITICAL - ❌ Критическая ошибка при запуске бота: unrecognized token: "#"
+2025-10-09 17:40:54 - root - INFO - 🔴 Бот завершил работу
+2025-10-09 17:47:37 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 17:47:37 - root - INFO - 🔄 Запуск бота...
+2025-10-09 17:47:37 - discord_bot.database - INFO - Начало инициализации базы данных
+2025-10-09 17:47:37 - discord_bot.database - INFO - ✅ База данных успешно инициализирована
+2025-10-09 17:47:37 - root - INFO - ✅ База данных инициализирована
+2025-10-09 17:47:38 - root - INFO - 🔄 Подключение к Discord установлено
+2025-10-09 17:47:38 - root - INFO - ✅ Загружен модуль: roles.py
+2025-10-09 17:47:38 - root - INFO - ✅ Загружен модуль: tickets.py
+2025-10-09 17:47:38 - root - INFO - ✅ Загружен модуль: voice.py
+2025-10-09 17:47:40 - root - INFO - ✅ Бот copymanager#8112 успешно запущен!
+2025-10-09 17:47:40 - root - INFO - 📊 Бот работает на 1 серверах
+2025-10-09 17:47:47 - root - INFO - 🔴 Бот завершил работу
+2025-10-09 17:47:49 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 17:47:49 - root - INFO - 🔄 Запуск бота...
+2025-10-09 17:47:49 - discord_bot.database - INFO - Начало инициализации базы данных
+2025-10-09 17:47:49 - discord_bot.database - INFO - ✅ База данных успешно инициализирована
+2025-10-09 17:47:49 - root - INFO - ✅ База данных инициализирована
+2025-10-09 17:47:50 - root - CRITICAL - ❌ Критическая ошибка при запуске бота: 403 Forbidden (error code: 0): <!DOCTYPE html>
+<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->
+<!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en-US"> <![endif]-->
+<!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en-US"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en-US"> <!--<![endif]-->
+<head>
+<title>Attention Required! | Cloudflare</title>
+<meta charset="UTF-8" />
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="stylesheet" id="cf_styles-css" href="/cdn-cgi/styles/cf.errors.css" />
+<!--[if lt IE 9]><link rel="stylesheet" id='cf_styles-ie-css' href="/cdn-cgi/styles/cf.errors.ie.css" /><![endif]-->
+<style>body{margin:0;padding:0}</style>
+
+
+<!--[if gte IE 10]><!-->
+<script>
+  if (!navigator.cookieEnabled) {
+    window.addEventListener('DOMContentLoaded', function () {
+      var cookieEl = document.getElementById('cookie-alert');
+      cookieEl.style.display = 'block';
+    })
+  }
+</script>
+<!--<![endif]-->
+
+</head>
+<body>
+  <div id="cf-wrapper">
+    <div class="cf-alert cf-alert-error cf-cookie-error" id="cookie-alert" data-translate="enable_cookies">Please enable cookies.</div>
+    <div id="cf-error-details" class="cf-error-details-wrapper">
+      <div class="cf-wrapper cf-header cf-error-overview">
+        <h1 data-translate="block_headline">Sorry, you have been blocked</h1>
+        <h2 class="cf-subheadline"><span data-translate="unable_to_access">You are unable to access</span> discord.com</h2>
+      </div><!-- /.header -->
+
+      <div class="cf-section cf-highlight">
+        <div class="cf-wrapper">
+          <div class="cf-screenshot-container cf-screenshot-full">
+            
+              <span class="cf-no-screenshot error"></span>
+            
+          </div>
+        </div>
+      </div><!-- /.captcha-container -->
+
+      <div class="cf-section cf-wrapper">
+        <div class="cf-columns two">
+          <div class="cf-column">
+            <h2 data-translate="blocked_why_headline">Why have I been blocked?</h2>
+
+            <p data-translate="blocked_why_detail">This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.</p>
+          </div>
+
+          <div class="cf-column">
+            <h2 data-translate="blocked_resolve_headline">What can I do to resolve this?</h2>
+
+            <p data-translate="blocked_resolve_detail">You can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.</p>
+          </div>
+        </div>
+      </div><!-- /.section -->
+
+      <div class="cf-error-footer cf-wrapper w-240 lg:w-full py-10 sm:py-4 sm:px-8 mx-auto text-center sm:text-left border-solid border-0 border-t border-gray-300">
+    <p class="text-13">
+      <span class="cf-footer-item sm:block sm:mb-1">Cloudflare Ray ID: <strong class="font-semibold">98beace5ed11e94f</strong></span>
+      <span class="cf-footer-separator sm:hidden">&bull;</span>
+      <span id="cf-footer-item-ip" class="cf-footer-item hidden sm:block sm:mb-1">
+        Your IP:
+        <button type="button" id="cf-footer-ip-reveal" class="cf-footer-ip-reveal-btn">Click to reveal</button>
+        <span class="hidden" id="cf-footer-ip">104.28.198.246</span>
+        <span class="cf-footer-separator sm:hidden">&bull;</span>
+      </span>
+      <span class="cf-footer-item sm:block sm:mb-1"><span>Performance &amp; security by</span> <a rel="noopener noreferrer" href="https://www.cloudflare.com/5xx-error-landing" id="brand_link" target="_blank">Cloudflare</a></span>
+      
+    </p>
+    <script>(function(){function d(){var b=a.getElementById("cf-footer-item-ip"),c=a.getElementById("cf-footer-ip-reveal");b&&"classList"in b&&(b.classList.remove("hidden"),c.addEventListener("click",function(){c.classList.add("hidden");a.getElementById("cf-footer-ip").classList.remove("hidden")}))}var a=document;document.addEventListener&&a.addEventListener("DOMContentLoaded",d)})();</script>
+  </div><!-- /.error-footer -->
+
+    </div><!-- /#cf-error-details -->
+  </div><!-- /#cf-wrapper -->
+
+  <script>
+    window._cf_translation = {};
+    
+    
+  </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98beace5ed11e94f',t:'MTc2MDAyMTI2OQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+2025-10-09 17:47:50 - root - INFO - 🔴 Бот завершил работу
+2025-10-09 17:49:55 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 17:49:55 - root - INFO - 🔄 Запуск бота...
+2025-10-09 17:49:55 - discord_bot.database - INFO - Начало инициализации базы данных
+2025-10-09 17:49:55 - discord_bot.database - INFO - ✅ База данных успешно инициализирована
+2025-10-09 17:49:55 - root - INFO - ✅ База данных инициализирована
+2025-10-09 17:49:55 - root - CRITICAL - ❌ Критическая ошибка при запуске бота: 429 Too Many Requests (error code: 0): <!doctype html>
+<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->
+<!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en-US"> <![endif]-->
+<!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en-US"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="en-US">
+    <!--<![endif]-->
+    <head>
+        <title>Access denied | discord.com used Cloudflare to restrict access | discord.com | Cloudflare</title>
+        <meta charset="UTF-8" />
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="stylesheet" id="cf_styles-css" href="/cdn-cgi/styles/main.css" /> <script>
+  (function(){if(document.addEventListener&&window.XMLHttpRequest&&JSON&&JSON.stringify){var e=function(a){var c=document.getElementById("error-feedback-survey"),d=document.getElementById("error-feedback-success"),b=new XMLHttpRequest;a={event:"feedback clicked",properties:{errorCode: 1015 },helpful:a,version: 1 };b.open("POST","https://sparrow.cloudflare.com/api/v1/event");b.setRequestHeader("Content-Type","application/json");b.setRequestHeader("Sparrow-Source-Key","c771f0e4b54944bebf4261d44bd79a1e");
+b.send(JSON.stringify(a));c.classList.add("feedback-hidden");d.classList.remove("feedback-hidden")};document.addEventListener("DOMContentLoaded",function(){var a=document.getElementById("error-feedback"),c=document.getElementById("feedback-button-yes"),d=document.getElementById("feedback-button-no");"classList"in a&&(a.classList.remove("feedback-hidden"),c.addEventListener("click",function(){e(!0)}),d.addEventListener("click",function(){e(!1)}))})}})();
+</script>
+        <script
+            defer
+            src="https://performance.radar.cloudflare.com/beacon.js"
+        ></script>
+    </head>
+    <body>
+        <div id="cf-wrapper">
+            <div
+                class="cf-alert cf-alert-error cf-cookie-error hidden"
+                id="cookie-alert"
+                data-translate="enable_cookies"
+            >
+                Please enable cookies.
+            </div>
+            <div id="cf-error-details" class="p-0">
+                <header
+                    class="mx-auto pt-10 lg:pt-6 lg:px-8 w-240 lg:w-full mb-15 antialiased"
+                >
+                    <h1
+                        class="inline-block md:block mr-2 md:mb-2 font-light text-60 md:text-3xl text-black-dark leading-tight"
+                    >
+                        <span data-translate="error">Error</span>
+                        <span>1015</span>
+                    </h1>
+                    <span
+                        class="inline-block md:block heading-ray-id font-mono text-15 lg:text-sm lg:leading-relaxed"
+                        >Ray ID: 98beaff73c39e498 &bull;</span
+                    >
+                    <span
+                        class="inline-block md:block heading-ray-id font-mono text-15 lg:text-sm lg:leading-relaxed"
+                        >2025-10-09 14:49:55 UTC</span
+                    >
+                    <h2
+                        class="text-gray-600 leading-1.3 text-3xl lg:text-2xl font-light"
+                    >
+                        You are being rate limited
+                    </h2>
+                </header>
+                
+                
+                <section class="w-240 lg:w-full mx-auto mb-8 lg:px-8">
+                    <div id="what-happened-section" class="w-1/2 md:w-full">
+                        <h2
+                            class="text-3xl leading-tight font-normal mb-4 text-black-dark antialiased"
+                            data-translate="what_happened"
+                        >
+                            What happened?
+                        </h2>
+                        
+                            <p>The owner of this website (discord.com) has banned you temporarily from accessing this website.</p>
+                        
+                        
+                        <p>
+                            Please see
+                            <a
+                                rel="noopener noreferrer"
+                                href="https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1015/"
+                                target="_blank"
+                                >https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1015/</a
+                            >
+                            for more details.
+                        </p>
+                        
+                    </div>
+
+                    
+                </section>
+                
+
+                <div class="feedback-hidden py-8 text-center" id="error-feedback">
+    <div id="error-feedback-survey" class="footer-line-wrapper">
+        Was this page helpful?
+        <button
+            class="border border-solid bg-white cf-button cursor-pointer ml-4 px-4 py-2 rounded"
+            id="feedback-button-yes"
+            type="button"
+        >
+            Yes
+        </button>
+        <button
+            class="border border-solid bg-white cf-button cursor-pointer ml-4 px-4 py-2 rounded"
+            id="feedback-button-no"
+            type="button"
+        >
+            No
+        </button>
+    </div>
+    <div class="feedback-success feedback-hidden" id="error-feedback-success">
+        Thank you for your feedback!
+    </div>
+</div> <div class="cf-error-footer cf-wrapper w-240 lg:w-full py-10 sm:py-4 sm:px-8 mx-auto text-center sm:text-left border-solid border-0 border-t border-gray-300">
+    <p class="text-13">
+      <span class="cf-footer-item sm:block sm:mb-1">Cloudflare Ray ID: <strong class="font-semibold">98beaff73c39e498</strong></span>
+      <span class="cf-footer-separator sm:hidden">&bull;</span>
+      <span id="cf-footer-item-ip" class="cf-footer-item hidden sm:block sm:mb-1">
+        Your IP:
+        <button type="button" id="cf-footer-ip-reveal" class="cf-footer-ip-reveal-btn">Click to reveal</button>
+        <span class="hidden" id="cf-footer-ip">104.28.198.242</span>
+        <span class="cf-footer-separator sm:hidden">&bull;</span>
+      </span>
+      <span class="cf-footer-item sm:block sm:mb-1"><span>Performance &amp; security by</span> <a rel="noopener noreferrer" href="https://www.cloudflare.com/5xx-error-landing" id="brand_link" target="_blank">Cloudflare</a></span>
+      
+    </p>
+    <script>(function(){function d(){var b=a.getElementById("cf-footer-item-ip"),c=a.getElementById("cf-footer-ip-reveal");b&&"classList"in b&&(b.classList.remove("hidden"),c.addEventListener("click",function(){c.classList.add("hidden");a.getElementById("cf-footer-ip").classList.remove("hidden")}))}var a=document;document.addEventListener&&a.addEventListener("DOMContentLoaded",d)})();</script>
+  </div><!-- /.error-footer -->
+            </div>
+            <!-- /#cf-error-details -->
+        </div>
+        <!-- /#cf-wrapper -->
+
+         <script>
+    window._cf_translation = {};
+    
+    
+  </script> 
+        
+    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98beaff73c39e498',t:'MTc2MDAyMTM5NQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+2025-10-09 17:49:55 - root - INFO - 🔴 Бот завершил работу
+2025-10-09 17:52:23 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 17:52:23 - root - INFO - 🔄 Запуск бота...
+2025-10-09 17:52:23 - discord_bot.database - INFO - Начало инициализации базы данных
+2025-10-09 17:52:23 - discord_bot.database - INFO - ✅ База данных успешно инициализирована
+2025-10-09 17:52:23 - root - INFO - ✅ База данных инициализирована
+2025-10-09 17:52:24 - root - INFO - 🔄 Подключение к Discord установлено
+2025-10-09 17:52:24 - root - INFO - ✅ Загружен модуль: roles.py
+2025-10-09 17:52:24 - root - INFO - ✅ Загружен модуль: tickets.py
+2025-10-09 17:52:24 - root - INFO - ✅ Загружен модуль: voice.py
+2025-10-09 17:52:26 - root - INFO - ✅ Бот copymanager#8112 успешно запущен!
+2025-10-09 17:52:26 - root - INFO - 📊 Бот работает на 1 серверах
+2025-10-09 17:55:37 - root - INFO - 🔴 Бот завершил работу
+2025-10-09 17:55:41 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 17:55:41 - root - INFO - 🔄 Запуск бота...
+2025-10-09 17:55:41 - discord_bot.database - INFO - Начало инициализации базы данных
+2025-10-09 17:55:41 - discord_bot.database - INFO - ✅ База данных успешно инициализирована
+2025-10-09 17:55:41 - root - INFO - ✅ База данных инициализирована
+2025-10-09 17:55:42 - root - INFO - 🔄 Подключение к Discord установлено
+2025-10-09 17:55:42 - root - INFO - ✅ Загружен модуль: roles.py
+2025-10-09 17:55:42 - root - INFO - ✅ Загружен модуль: tickets.py
+2025-10-09 17:55:42 - root - INFO - ✅ Загружен модуль: voice.py
+2025-10-09 17:55:44 - root - INFO - ✅ Бот copymanager#8112 успешно запущен!
+2025-10-09 17:55:44 - root - INFO - 📊 Бот работает на 1 серверах
+2025-10-09 17:59:16 - root - INFO - 🔴 Бот завершил работу
+2025-10-09 18:07:50 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 18:07:50 - root - INFO - 🔄 Запуск бота...
+2025-10-09 18:07:50 - discord_bot.database - INFO - ✅ База данных инициализирована
+2025-10-09 18:07:50 - root - INFO - ✅ База данных инициализирована
+2025-10-09 18:07:51 - root - INFO - 🔄 Подключение к Discord установлено
+2025-10-09 18:07:51 - root - INFO - ✅ Загружен модуль: roles.py
+2025-10-09 18:07:51 - root - INFO - ✅ Загружен модуль: tickets.py
+2025-10-09 18:07:51 - root - INFO - ✅ Загружен модуль: voice.py
+2025-10-09 18:07:53 - root - INFO - ✅ Бот copymanager#8112 успешно запущен!
+2025-10-09 18:07:53 - root - INFO - 📊 Бот работает на 1 серверах
+2025-10-09 18:07:53 - root - INFO - 🌐 Глобальных команд зарегистрировано: 7
+2025-10-09 18:07:53 - root - INFO -   - sync: 1425862331946242272
+2025-10-09 18:07:53 - root - INFO -   - reload: 1425862331946242273
+2025-10-09 18:07:53 - root - INFO -   - ping: 1425862331946242274
+2025-10-09 18:07:53 - root - INFO -   - setup_roles: 1425862331946242275
+2025-10-09 18:07:53 - root - INFO -   - setup_tickets: 1425862331946242276
+2025-10-09 18:07:53 - root - INFO -   - close: 1425862331946242277
+2025-10-09 18:07:53 - root - INFO -   - setup_voice_creator: 1425862331946242278
+2025-10-09 18:11:16 - root - INFO - 🔴 Бот завершил работу
+2025-10-09 18:11:20 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 18:11:20 - root - INFO - 🔄 Запуск бота...
+2025-10-09 18:11:20 - discord_bot.database - INFO - ✅ База данных инициализирована
+2025-10-09 18:11:20 - root - INFO - ✅ База данных инициализирована
+2025-10-09 18:11:21 - root - INFO - 🔄 Подключение к Discord установлено
+2025-10-09 18:11:21 - root - INFO - ✅ Загружен модуль: roles.py
+2025-10-09 18:11:21 - root - INFO - ✅ Загружен модуль: tickets.py
+2025-10-09 18:11:21 - root - INFO - ✅ Загружен модуль: voice.py
+2025-10-09 18:11:23 - root - INFO - ✅ Бот copymanager#8112 успешно запущен!
+2025-10-09 18:11:23 - root - INFO - 📊 Бот работает на 1 серверах
+2025-10-09 18:11:23 - root - INFO - 🌐 Глобальных команд зарегистрировано: 7
+2025-10-09 18:11:23 - root - INFO -   - sync: 1425862331946242272
+2025-10-09 18:11:23 - root - INFO -   - reload: 1425862331946242273
+2025-10-09 18:11:23 - root - INFO -   - ping: 1425862331946242274
+2025-10-09 18:11:23 - root - INFO -   - setup_roles: 1425862331946242275
+2025-10-09 18:11:23 - root - INFO -   - setup_tickets: 1425862331946242276
+2025-10-09 18:11:23 - root - INFO -   - close: 1425862331946242277
+2025-10-09 18:11:23 - root - INFO -   - setup_voice_creator: 1425862331946242278
+2025-10-09 18:21:06 - root - INFO - 🔴 Бот завершил работу
+2025-10-09 18:21:10 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 18:21:10 - root - INFO - 🔄 Запуск бота...
+2025-10-09 18:21:10 - discord_bot.database - INFO - ✅ База данных инициализирована
+2025-10-09 18:21:10 - root - INFO - ✅ База данных инициализирована
+2025-10-09 18:21:12 - root - INFO - 🔄 Подключение к Discord установлено
+2025-10-09 18:21:12 - root - INFO - ✅ Загружен модуль: roles.py
+2025-10-09 18:21:12 - root - INFO - ✅ Загружен модуль: tickets.py
+2025-10-09 18:21:12 - root - INFO - ✅ Загружен модуль: voice.py
+2025-10-09 18:21:14 - root - INFO - ✅ Бот copymanager#8112 успешно запущен!
+2025-10-09 18:21:14 - root - INFO - 📊 Бот работает на 1 серверах
+2025-10-09 18:21:14 - root - INFO - 🌐 Глобальных команд зарегистрировано: 7
+2025-10-09 18:21:14 - root - INFO -   - sync: 1425862331946242272
+2025-10-09 18:21:14 - root - INFO -   - reload: 1425862331946242273
+2025-10-09 18:21:14 - root - INFO -   - ping: 1425862331946242274
+2025-10-09 18:21:14 - root - INFO -   - setup_roles: 1425862331946242275
+2025-10-09 18:21:14 - root - INFO -   - setup_tickets: 1425862331946242276
+2025-10-09 18:21:14 - root - INFO -   - close: 1425862331946242277
+2025-10-09 18:21:14 - root - INFO -   - setup_voice_creator: 1425862331946242278
+2025-10-09 18:22:01 - root - INFO - 🔴 Бот завершил работу
+2025-10-09 18:22:29 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 18:22:29 - root - INFO - 🔄 Запуск бота...
+2025-10-09 18:22:29 - discord_bot.database - INFO - ✅ База данных инициализирована
+2025-10-09 18:22:29 - root - INFO - ✅ База данных инициализирована
+2025-10-09 18:22:29 - root - CRITICAL - ❌ Критическая ошибка при запуске бота: 429 Too Many Requests (error code: 0): <!doctype html>
+<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->
+<!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en-US"> <![endif]-->
+<!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en-US"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="en-US">
+    <!--<![endif]-->
+    <head>
+        <title>Access denied | discord.com used Cloudflare to restrict access | discord.com | Cloudflare</title>
+        <meta charset="UTF-8" />
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="stylesheet" id="cf_styles-css" href="/cdn-cgi/styles/main.css" /> <script>
+  (function(){if(document.addEventListener&&window.XMLHttpRequest&&JSON&&JSON.stringify){var e=function(a){var c=document.getElementById("error-feedback-survey"),d=document.getElementById("error-feedback-success"),b=new XMLHttpRequest;a={event:"feedback clicked",properties:{errorCode: 1015 },helpful:a,version: 1 };b.open("POST","https://sparrow.cloudflare.com/api/v1/event");b.setRequestHeader("Content-Type","application/json");b.setRequestHeader("Sparrow-Source-Key","c771f0e4b54944bebf4261d44bd79a1e");
+b.send(JSON.stringify(a));c.classList.add("feedback-hidden");d.classList.remove("feedback-hidden")};document.addEventListener("DOMContentLoaded",function(){var a=document.getElementById("error-feedback"),c=document.getElementById("feedback-button-yes"),d=document.getElementById("feedback-button-no");"classList"in a&&(a.classList.remove("feedback-hidden"),c.addEventListener("click",function(){e(!0)}),d.addEventListener("click",function(){e(!1)}))})}})();
+</script>
+        <script
+            defer
+            src="https://performance.radar.cloudflare.com/beacon.js"
+        ></script>
+    </head>
+    <body>
+        <div id="cf-wrapper">
+            <div
+                class="cf-alert cf-alert-error cf-cookie-error hidden"
+                id="cookie-alert"
+                data-translate="enable_cookies"
+            >
+                Please enable cookies.
+            </div>
+            <div id="cf-error-details" class="p-0">
+                <header
+                    class="mx-auto pt-10 lg:pt-6 lg:px-8 w-240 lg:w-full mb-15 antialiased"
+                >
+                    <h1
+                        class="inline-block md:block mr-2 md:mb-2 font-light text-60 md:text-3xl text-black-dark leading-tight"
+                    >
+                        <span data-translate="error">Error</span>
+                        <span>1015</span>
+                    </h1>
+                    <span
+                        class="inline-block md:block heading-ray-id font-mono text-15 lg:text-sm lg:leading-relaxed"
+                        >Ray ID: 98bedfacf9d4e48a &bull;</span
+                    >
+                    <span
+                        class="inline-block md:block heading-ray-id font-mono text-15 lg:text-sm lg:leading-relaxed"
+                        >2025-10-09 15:22:29 UTC</span
+                    >
+                    <h2
+                        class="text-gray-600 leading-1.3 text-3xl lg:text-2xl font-light"
+                    >
+                        You are being rate limited
+                    </h2>
+                </header>
+                
+                
+                <section class="w-240 lg:w-full mx-auto mb-8 lg:px-8">
+                    <div id="what-happened-section" class="w-1/2 md:w-full">
+                        <h2
+                            class="text-3xl leading-tight font-normal mb-4 text-black-dark antialiased"
+                            data-translate="what_happened"
+                        >
+                            What happened?
+                        </h2>
+                        
+                            <p>The owner of this website (discord.com) has banned you temporarily from accessing this website.</p>
+                        
+                        
+                        <p>
+                            Please see
+                            <a
+                                rel="noopener noreferrer"
+                                href="https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1015/"
+                                target="_blank"
+                                >https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1015/</a
+                            >
+                            for more details.
+                        </p>
+                        
+                    </div>
+
+                    
+                </section>
+                
+
+                <div class="feedback-hidden py-8 text-center" id="error-feedback">
+    <div id="error-feedback-survey" class="footer-line-wrapper">
+        Was this page helpful?
+        <button
+            class="border border-solid bg-white cf-button cursor-pointer ml-4 px-4 py-2 rounded"
+            id="feedback-button-yes"
+            type="button"
+        >
+            Yes
+        </button>
+        <button
+            class="border border-solid bg-white cf-button cursor-pointer ml-4 px-4 py-2 rounded"
+            id="feedback-button-no"
+            type="button"
+        >
+            No
+        </button>
+    </div>
+    <div class="feedback-success feedback-hidden" id="error-feedback-success">
+        Thank you for your feedback!
+    </div>
+</div> <div class="cf-error-footer cf-wrapper w-240 lg:w-full py-10 sm:py-4 sm:px-8 mx-auto text-center sm:text-left border-solid border-0 border-t border-gray-300">
+    <p class="text-13">
+      <span class="cf-footer-item sm:block sm:mb-1">Cloudflare Ray ID: <strong class="font-semibold">98bedfacf9d4e48a</strong></span>
+      <span class="cf-footer-separator sm:hidden">&bull;</span>
+      <span id="cf-footer-item-ip" class="cf-footer-item hidden sm:block sm:mb-1">
+        Your IP:
+        <button type="button" id="cf-footer-ip-reveal" class="cf-footer-ip-reveal-btn">Click to reveal</button>
+        <span class="hidden" id="cf-footer-ip">104.28.198.242</span>
+        <span class="cf-footer-separator sm:hidden">&bull;</span>
+      </span>
+      <span class="cf-footer-item sm:block sm:mb-1"><span>Performance &amp; security by</span> <a rel="noopener noreferrer" href="https://www.cloudflare.com/5xx-error-landing" id="brand_link" target="_blank">Cloudflare</a></span>
+      
+    </p>
+    <script>(function(){function d(){var b=a.getElementById("cf-footer-item-ip"),c=a.getElementById("cf-footer-ip-reveal");b&&"classList"in b&&(b.classList.remove("hidden"),c.addEventListener("click",function(){c.classList.add("hidden");a.getElementById("cf-footer-ip").classList.remove("hidden")}))}var a=document;document.addEventListener&&a.addEventListener("DOMContentLoaded",d)})();</script>
+  </div><!-- /.error-footer -->
+            </div>
+            <!-- /#cf-error-details -->
+        </div>
+        <!-- /#cf-wrapper -->
+
+         <script>
+    window._cf_translation = {};
+    
+    
+  </script> 
+        
+    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98bedfacf9d4e48a',t:'MTc2MDAyMzM0OQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+2025-10-09 18:22:29 - root - INFO - 🔴 Бот завершил работу
+2025-10-09 18:23:42 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 18:23:42 - root - INFO - 🔄 Запуск бота...
+2025-10-09 18:23:42 - discord_bot.database - INFO - ✅ База данных инициализирована
+2025-10-09 18:23:42 - root - INFO - ✅ База данных инициализирована
+2025-10-09 18:23:43 - root - INFO - 🔄 Подключение к Discord установлено
+2025-10-09 18:23:43 - root - INFO - ✅ Загружен модуль: roles.py
+2025-10-09 18:23:43 - root - INFO - ✅ Загружен модуль: tickets.py
+2025-10-09 18:23:43 - root - INFO - ✅ Загружен модуль: voice.py
+2025-10-09 18:23:45 - root - INFO - ✅ Бот copymanager#8112 успешно запущен!
+2025-10-09 18:23:45 - root - INFO - 📊 Бот работает на 1 серверах
+2025-10-09 18:23:46 - root - INFO - 🌐 Глобальных команд зарегистрировано: 7
+2025-10-09 18:23:46 - root - INFO -   - sync: 1425862331946242272
+2025-10-09 18:23:46 - root - INFO -   - reload: 1425862331946242273
+2025-10-09 18:23:46 - root - INFO -   - ping: 1425862331946242274
+2025-10-09 18:23:46 - root - INFO -   - setup_roles: 1425862331946242275
+2025-10-09 18:23:46 - root - INFO -   - setup_tickets: 1425862331946242276
+2025-10-09 18:23:46 - root - INFO -   - close: 1425862331946242277
+2025-10-09 18:23:46 - root - INFO -   - setup_voice_creator: 1425862331946242278
+2025-10-09 18:23:56 - root - INFO - 🔴 Бот завершил работу
+2025-10-10 19:47:50 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-10 19:47:50 - root - INFO - 🔄 Запуск бота...
+2025-10-10 19:47:50 - discord_bot.database - INFO - ✅ База данных инициализирована
+2025-10-10 19:47:50 - root - INFO - ✅ База данных инициализирована
+2025-10-10 19:47:51 - root - INFO - 🔄 Подключение к Discord установлено
+2025-10-10 19:47:51 - root - INFO - ✅ Загружен модуль: roles.py
+2025-10-10 19:47:51 - root - INFO - ✅ Загружен модуль: tickets.py
+2025-10-10 19:47:51 - root - INFO - ✅ Загружен модуль: voice.py
+2025-10-10 19:47:53 - root - INFO - ✅ Бот copymanager#8112 успешно запущен!
+2025-10-10 19:47:53 - root - INFO - 📊 Бот работает на 1 серверах
+2025-10-10 19:47:53 - root - INFO - 🌐 Глобальных команд зарегистрировано: 7
+2025-10-10 19:47:53 - root - INFO -   - sync: 1425862331946242272
+2025-10-10 19:47:53 - root - INFO -   - reload: 1425862331946242273
+2025-10-10 19:47:53 - root - INFO -   - ping: 1425862331946242274
+2025-10-10 19:47:53 - root - INFO -   - setup_roles: 1425862331946242275
+2025-10-10 19:47:53 - root - INFO -   - setup_tickets: 1425862331946242276
+2025-10-10 19:47:53 - root - INFO -   - close: 1425862331946242277
+2025-10-10 19:47:53 - root - INFO -   - setup_voice_creator: 1425862331946242278
+2025-10-10 19:51:01 - discord_bot.database - ERROR - ❌ Ошибка добавления тикета: table tickets has no column named description
+2025-10-10 19:51:30 - discord_bot.database - ERROR - ❌ Ошибка добавления тикета: table tickets has no column named description
+2025-10-10 19:52:54 - root - INFO - 🔴 Бот завершил работу
+2025-10-10 20:07:57 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-10 20:07:57 - root - INFO - 🔄 Запуск бота...
+2025-10-10 20:07:57 - discord_bot.database - INFO - ✅ Добавлен столбец description в таблицу tickets
+2025-10-10 20:07:57 - discord_bot.database - INFO - ✅ База данных инициализирована и проверена
+2025-10-10 20:07:57 - root - INFO - ✅ База данных инициализирована
+2025-10-10 20:07:58 - root - INFO - 🔄 Подключение к Discord установлено
+2025-10-10 20:07:58 - root - INFO - ✅ Загружен модуль: roles.py
+2025-10-10 20:07:58 - root - INFO - ✅ Загружен модуль: tickets.py
+2025-10-10 20:07:58 - root - INFO - ✅ Загружен модуль: voice.py
+2025-10-10 20:08:00 - root - INFO - ✅ Бот copymanager#8112 успешно запущен!
+2025-10-10 20:08:00 - root - INFO - 📊 Бот работает на 1 серверах
+2025-10-10 20:08:00 - root - INFO - 🌐 Глобальных команд зарегистрировано: 7
+2025-10-10 20:08:00 - root - INFO -   - sync: 1425862331946242272
+2025-10-10 20:08:00 - root - INFO -   - reload: 1425862331946242273
+2025-10-10 20:08:00 - root - INFO -   - ping: 1425862331946242274
+2025-10-10 20:08:00 - root - INFO -   - setup_roles: 1425862331946242275
+2025-10-10 20:08:00 - root - INFO -   - setup_tickets: 1425862331946242276
+2025-10-10 20:08:00 - root - INFO -   - close: 1425862331946242277
+2025-10-10 20:08:00 - root - INFO -   - setup_voice_creator: 1425862331946242278
+2025-10-10 21:19:47 - root - INFO - 🔴 Бот завершил работу
+2025-10-11 16:33:51 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-11 16:39:26 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-11 16:53:01 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-11 16:53:41 - disnake.client - WARNING - PyNaCl is not installed, voice will NOT be supported

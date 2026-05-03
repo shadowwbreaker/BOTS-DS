@@ -1,0 +1,45 @@
+# ./docker-compose.yml
+version: '3.8'
+
+services:
+  discord-bot:
+    build: .
+    container_name: discord_security_bot
+    environment:
+      - BOT_TOKEN=${BOT_TOKEN}
+      - DATABASE_URL=sqlite:///app/data/bot_data.db
+    volumes:
+      - ./data:/app/data
+      - ./configs:/app/configs
+      - ./backups:/app/backups
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import requests; requests.get('http://localhost:5000/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    labels:
+      - "description=Discord Security Bot with anti-raid protection"
+
+  web-dashboard:
+    build: .
+    container_name: bot_dashboard
+    command: python web/dashboard.py
+    ports:
+      - "5000:5000"
+    environment:
+      - BOT_TOKEN=${BOT_TOKEN}
+      - DATABASE_URL=sqlite:///app/data/bot_data.db
+    volumes:
+      - ./data:/app/data
+      - ./configs:/app/configs
+    depends_on:
+      - discord-bot
+    restart: unless-stopped
+    labels:
+      - "description=Web Dashboard for Discord Security Bot"
+
+volumes:
+  bot_data:
+  bot_configs:
+  bot_backups:

@@ -1,0 +1,31 @@
+bot:
+  status: "online"
+  activity: "Managing your server"
+  activity_type: "playing"
+  # Activity types: playing, listening, watching, streaming
+
+features:
+  voice_channels: true
+  role_management: true
+  ticket_system: true
+
+web_dashboard:
+  enabled: false
+  host: "localhost"
+  port: 5000
+  # Set to true to enable web dashboard
+
+logging:
+  level: "INFO"
+  file: "bot.log"
+
+database:
+  path: "bot_data.db"
+  backup_interval: 24
+  # Backup interval in hours
+
+security:
+  allowed_roles:
+    - "Admin"
+    - "Moderator"
+  blacklisted_servers: []
